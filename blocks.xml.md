@@ -16,21 +16,6 @@ Each block is defined as:
     <!-- Add additional values here -->
 </block>
 ```
-<append xpath="/blocks">
-    <!-- Add custom blocks here --!>
-</append>
-
-
-Each block is defined as:  
-
-xml
-<block name="{BLOCK_NAME}">
-    <property name="{PROPERTY_NAME}" value="{PROPERTY_VALUE}"/>
-    <!-- Add additional values here --!>
-</block>
-
-
-
 ---
 
 ## **{PROPERTY_NAME} Property Names**  
